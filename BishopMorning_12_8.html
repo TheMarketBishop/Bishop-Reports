@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Market Tuesday · Dec 8, 2026 · The Market Bishop</title>
+<style>
+:root{--blue:#00aaff;--purple:#ff44aa;--teal:#00e5cc;--red:#ff3355;--amber:#ffaa00;--green:#44ff88;--coral:#ff7a59;--text:#e8e8ec;--dim:rgba(255,255,255,.5);--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#000;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;line-height:1.65;letter-spacing:.01em;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 15% 0%,rgba(0,170,255,.07) 0%,transparent 50%),radial-gradient(ellipse at 85% 100%,rgba(255,68,170,.05) 0%,transparent 50%);pointer-events:none;z-index:0}
+.mono{font-family:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--green));z-index:20;box-shadow:0 0 10px rgba(0,170,255,.6)}
+nav.top{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.78);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .inner{max-width:820px;margin:0 auto;display:flex;gap:.35rem;overflow-x:auto;padding:.55rem 1rem;scrollbar-width:none}
+nav.top a{flex:none;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);text-decoration:none;padding:.3rem .65rem;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav.top a:hover,nav.top a.on{color:#fff;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
+.page{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:2.2rem 1.25rem 4rem}
+.hdr{margin-bottom:1.6rem;animation:up .7s ease both}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:2.5rem;font-weight:200;letter-spacing:-.02em;color:#fff;line-height:1.1;margin:.35rem 0 .5rem}
+h1 .accent{font-weight:650;background:linear-gradient(90deg,var(--blue),var(--green));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.headline{font-size:1.15rem;color:#fff;font-weight:500}
+.stamp{display:inline-flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.6rem;font-size:.7rem;letter-spacing:.1em;color:rgba(255,255,255,.35)}
+.live{color:var(--green);text-shadow:0 0 8px rgba(68,255,136,.5)}
+.sample{color:var(--amber);border:1px solid rgba(255,170,0,.35);padding:.05rem .45rem;border-radius:6px}
+.snap{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;padding:1.1rem 1.25rem;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(0,170,255,.05),rgba(255,68,170,.05));margin-bottom:1.8rem;animation:up .7s .15s ease both}
+@media(max-width:620px){.snap{grid-template-columns:repeat(2,1fr)}h1{font-size:2rem}}
+.snap .l{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.42);font-weight:600}
+.snap .v{display:block;font-size:1.02rem;font-weight:650;margin-top:.1rem}
+.red{color:var(--red);text-shadow:0 0 12px rgba(255,51,85,.35)}.amber{color:var(--amber);text-shadow:0 0 12px rgba(255,170,0,.35)}.green{color:var(--green);text-shadow:0 0 12px rgba(68,255,136,.35)}.blue{color:var(--blue);text-shadow:0 0 12px rgba(0,170,255,.35)}.purple{color:var(--purple);text-shadow:0 0 12px rgba(255,68,170,.35)}.teal{color:var(--teal)}
+section{position:relative;margin:0 0 1.5rem;padding:1.4rem 1.4rem 1.3rem;border-radius:18px;background:rgba(255,255,255,.025);border:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+section.in{opacity:1;transform:none}
+section::before{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;box-shadow:inset 0 0 40px var(--glow,rgba(0,170,255,.05))}
+.sh{display:flex;align-items:baseline;gap:.7rem;margin-bottom:.9rem}
+.num{font-family:"SF Mono",Menlo,monospace;font-size:.75rem;letter-spacing:.1em;opacity:.7}
+h2{font-size:1.2rem;font-weight:650;letter-spacing:.01em}
+.h-amber{--c:var(--amber);--glow:rgba(255,170,0,.06)}.h-coral{--c:var(--coral);--glow:rgba(255,122,89,.06)}.h-teal{--c:var(--teal);--glow:rgba(0,229,204,.06)}.h-blue{--c:var(--blue);--glow:rgba(0,170,255,.06)}.h-purple{--c:var(--purple);--glow:rgba(255,68,170,.06)}.h-green{--c:var(--green);--glow:rgba(68,255,136,.06)}.h-red{--c:var(--red);--glow:rgba(255,51,85,.06)}
+section h2,section .num{color:var(--c);text-shadow:0 0 14px color-mix(in srgb,var(--c) 45%,transparent)}
+section{border-color:color-mix(in srgb,var(--c) 22%,transparent)}
+p.ln{margin:.18rem 0}
+.read60 li{list-style:none;position:relative;padding:.55rem 0 .55rem 1.55rem;border-bottom:1px dashed var(--line)}
+.read60 li:last-child{border-bottom:0}
+.read60 li::before{content:"";position:absolute;left:.2rem;top:1.05rem;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.read60 b{color:#fff}
+.news{display:flex;flex-direction:column;gap:.7rem}
+.item{display:grid;grid-template-columns:auto 1fr;gap:.8rem;padding:.75rem .85rem;border-radius:12px;background:rgba(255,255,255,.025);border:1px solid var(--line)}
+.tag{font-family:"SF Mono",Menlo,monospace;font-size:.62rem;font-weight:700;letter-spacing:.08em;padding:.18rem .45rem;border-radius:6px;height:fit-content;white-space:nowrap}
+.tag.new{color:var(--green);border:1px solid rgba(68,255,136,.45);background:rgba(68,255,136,.06)}
+.tag.cont{color:var(--amber);border:1px solid rgba(255,170,0,.45);background:rgba(255,170,0,.06)}
+.item .t{color:#fff;font-weight:600}
+.item .why{color:var(--dim);font-size:.92rem;margin-top:.15rem}
+.item .why b{color:rgba(255,255,255,.8);font-weight:600}
+.ladder{width:100%;height:auto;margin:.4rem 0 .8rem}
+.ladder .px{font:600 12px "SF Mono",Menlo,monospace}
+.ladder .lbl{font:500 12.5px -apple-system,"Segoe UI",sans-serif}
+.ladder .dim{fill:rgba(0,170,255,.8);font-size:11px}
+.note{margin-top:.8rem;padding:.75rem .9rem;border-radius:12px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 7%,transparent);font-size:.93rem}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.42);text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--line)}
+td{padding:.6rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.tk{font-family:"SF Mono",Menlo,monospace;font-weight:700;color:#fff;white-space:nowrap}
+.cal{display:flex;flex-direction:column}
+.cal .row{display:grid;grid-template-columns:92px 1fr;gap:.8rem;padding:.55rem 0;border-bottom:1px dashed var(--line)}
+.cal .row:last-child{border-bottom:0}
+.cal .time{font-family:"SF Mono",Menlo,monospace;font-size:.82rem;color:var(--c);font-weight:700}
+.cal b{color:#fff}
+.strip{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin:.4rem 0 .7rem}
+@media(max-width:620px){.strip{grid-template-columns:repeat(4,1fr)}}
+.cell{border-radius:8px;padding:.45rem .2rem;text-align:center;font-family:"SF Mono",Menlo,monospace;font-size:.72rem;line-height:1.25}
+.cell b{display:block;font-size:.7rem;color:#fff}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1rem}
+@media(max-width:620px){.cases{grid-template-columns:1fr}}
+.case{padding:.85rem .95rem;border-radius:12px;font-size:.92rem}
+.case h3{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.35rem}
+.case.bull{background:rgba(68,255,136,.05);border:1px solid rgba(68,255,136,.3)}.case.bull h3{color:var(--green)}
+.case.bear{background:rgba(255,51,85,.05);border:1px solid rgba(255,51,85,.3)}.case.bear h3{color:var(--red)}
+.case.res{grid-column:1/-1;background:rgba(0,170,255,.05);border:1px solid rgba(0,170,255,.3)}.case.res h3{color:var(--blue)}
+.case ul{padding-left:1.1rem}.case li{margin:.15rem 0}
+.read-call{display:inline-block;font-weight:800;letter-spacing:.08em;font-size:.82rem;padding:.3rem .7rem;border-radius:8px;color:var(--amber);border:1px solid rgba(255,170,0,.5);background:rgba(255,170,0,.08);margin-bottom:.8rem;text-shadow:0 0 10px rgba(255,170,0,.4)}
+.kev{margin:0 0 .8rem;padding:.75rem .9rem;border-radius:12px;border:1px solid rgba(255,170,0,.35);background:rgba(255,170,0,.06);font-size:.95rem}
+.kev b{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:.2rem}
+.learn{background:linear-gradient(135deg,rgba(0,229,204,.06),rgba(0,170,255,.04))}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:.8rem 0}
+.mini div{padding:.7rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.88rem}
+.mini b{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.2rem}
+.played{border-style:dashed}
+.score{display:flex;flex-direction:column;gap:.45rem}
+.score div{display:grid;grid-template-columns:26px 1fr;gap:.5rem;align-items:start}
+.ok{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}.mid{color:var(--amber);font-weight:800}
+abbr{text-decoration:underline dotted rgba(255,255,255,.35);cursor:help}
+footer{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.8rem;color:rgba(255,255,255,.45)}
+footer .sig{font-size:1rem;color:#fff;margin-bottom:.8rem}
+footer p{margin:.35rem 0}
+footer a{color:var(--blue)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}nav.top,.progress{display:none}section{opacity:1!important;transform:none!important;break-inside:avoid}body::before{position:fixed}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}section{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<nav class="top"><div class="inner">
+<a href="#read">60-sec read</a><a href="#score">Scorecard</a><a href="#overnight">Overnight</a><a href="#levels">Levels</a><a href="#calendar">Calendar</a><a href="#focus">Focus</a><a href="#sectors">Sectors</a><a href="#bishop">Bishop's Read</a><a href="#learn">Learn</a>
+</div></nav>
+<main class="page">
+<header class="hdr">
+<div class="kicker">The Market Bishop · Pre-Market Report</div>
+<h1>Pre-Market <span class="accent">Tuesday</span></h1>
+<div class="headline">December 8, 2026 · Small bounce premarket, Fed and the $NVDA 10-Q both on Wednesday</div>
+<div class="stamp mono"><span class="live">◉ BUILT 8:38 AM ET</span><span>·</span><span>~5 min read</span></div>
+</header>
+
+<div class="snap">
+<div><span class="l">SPY premarket</span><span class="v green">723.07 · +0.3%</span></div>
+<div><span class="l">QQQ premarket</span><span class="v green">647.02 · +0.4%</span></div>
+<div><span class="l">NVDA premarket</span><span class="v green">132.43 · +1.2%</span></div>
+<div><span class="l">SPY vs the flip</span><span class="v red">7.9 below 730.97</span></div>
+<div><span class="l">Bishop's Read</span><span class="v amber">NEUTRAL · WATCH 725.65</span></div>
+<div><span class="l">Watch today</span><span class="v blue">725.65 · 718.92 · 10Y auction</span></div>
+</div>
+
+<section id="read" class="h-amber">
+<div class="sh"><span class="num">01</span><h2>The 60-Second Read</h2></div>
+<ul class="read60">
+<li><b>What happened:</b> Monday SPY never got back over Friday's low 725.67, it dropped to 718.92 and closed 721.14, −1.0%. $QQQ was −1.6% and $NVDA was −5.7%, it's down 16.5% in four sessions</li>
+<li><b>What matters today:</b> Stocks are bouncing a little premarket, SPY around 723.07, +0.3%, and NVDA +1.2%. Nvidia is expected to file its delayed 10-Q on Wednesday, the same day as the Fed. Prediction markets now show about a 98% chance the Fed hikes 25 basis points Wednesday</li>
+<li><b>What would change my view:</b> Getting back over 725.65, Monday's high and Friday's low, would be the first sign the selling is slowing down. Losing Monday's low 718.92 puts SPY back in the lower part of the range</li>
+</ul>
+</section>
+
+<section id="score" class="h-blue played">
+<div class="sh"><span class="num">02</span><h2>Monday's Scorecard</h2></div>
+<p class="ln" style="color:var(--dim);font-size:.88rem;margin-bottom:.6rem">What Monday's report said, and what actually happened</p>
+<div class="score">
+<div><span class="ok">✓</span><span>We said watch if SPY can get back over 725.67, and if it can't, 722 is next. Its high was 725.64, it never did, and it went to 718.92</span></div>
+<div><span class="mid">~</span><span>We said 722 was the next level. It didn't hold, SPY went 3 points under it before closing 721.14</span></div>
+<div><span class="ok">✓</span><span>We said stay away from $NVDA until the 10-Q is filed. It dropped as low as 126.54 and closed 130.87, −5.7%</span></div>
+<div><span class="ok">✓</span><span>We said keep size small until the Fed. SPY's range was 6.7 points and it closed near the low</span></div>
+</div>
+</section>
+
+<section id="overnight" class="h-coral">
+<div class="sh"><span class="num">03</span><h2>Since Monday's Close</h2></div>
+<div class="news">
+<div class="item"><span class="tag cont">DAY 5</span><div><div class="t">$NVDA: 10-Q expected Wednesday</div><div class="why">Semafor reports Nvidia's finance team is rushing to file the 10-Q on Wednesday, but some board members are worried about rushing it. JD Vance said Huang is not under investigation. Nvidia's board is also being sued for bringing Huang back as CEO. NVDA is around 132.43 premarket, +1.2% from 130.87, after falling 16.5% in four sessions. <b>Why it matters:</b> the filing is the thing everyone is waiting on, until then any bounce is just a bounce</div></div></div>
+<div class="item"><span class="tag new">NEW</span><div><div class="t">The Fed is now expected to hike</div><div class="why">JPMorgan now expects the Fed to raise rates three times, in December, January and March, to 4.50% to 4.75%. It says the reason is sticky inflation. Prediction markets now show about a 98% chance of a 25 basis point hike Wednesday. That's the opposite of what Trump asked for over the weekend. <b>Why it matters:</b> a hike is now what's expected, so what matters Wednesday is what Powell says about January and March</div></div></div>
+<div class="item"><span class="tag new">NEW</span><div><div class="t">$TSLA: SpaceX merger talks are off</div><div class="why">Tesla and SpaceX merger talks fell through Monday. BNP Paribas downgraded Tesla to Underperform this morning. TSLA is around 362.30 premarket, −1.6% from 368.12. <b>Why it matters:</b> one of the biggest names in the index lost its main story</div></div></div>
+<div class="item"><span class="tag new">NEW</span><div><div class="t">Geopolitics</div><div class="why">Iran's navy said an oil tanker hit a mine in the Strait of Hormuz and caught fire. The WSJ reports Defense Secretary Hegseth drafted a plan to stop all support to Ukraine and pull troops out of Europe if the government shuts down. <b>Why it matters:</b> a mine in Hormuz is the kind of headline that can move oil fast</div></div></div>
+<div class="item"><span class="tag cont">DAY 4</span><div><div class="t">Bitcoin</div><div class="why">Bitcoin ETFs had their worst month ever in November, about $6 billion pulled out. Julius Baer says the selloff overstates the encryption risk, Invesco says it could fall further. <b>Why it matters:</b> crypto has been leading risk-off moves, it's worth watching for a floor</div></div></div>
+</div>
+</section>
+
+<section id="levels" class="h-teal">
+<div class="sh"><span class="num">04</span><h2>Today's Levels · $SPY</h2></div>
+<svg viewBox="0 0 660 440" class="ladder" role="img" aria-label="SPY levels">
+<rect x="70" y="467.4" width="30" height="-356.1" rx="6" fill="rgba(0,170,255,.12)" stroke="rgba(0,170,255,.45)"/>
+<text x="85" y="127.3" text-anchor="middle" class="lbl dim">±$8.63</text><text x="85" y="140.3" text-anchor="middle" class="lbl dim">expected</text>
+<line x1="120" y1="24" x2="120" y2="416" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+<line x1="112" y1="86.5" x2="648" y2="86.5" stroke="#ffaa00" stroke-opacity="0.9" stroke-width="2" stroke-dasharray="0"/>
+<text x="58" y="90.5" text-anchor="end" class="px" fill="#ffaa00">730.97</text>
+<text x="136" y="81.5" class="lbl" fill="#ffaa00">Gamma flip · max pain 730 just under it</text>
+<line x1="112" y1="196.3" x2="648" y2="196.3" stroke="#00aaff" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="58" y="200.3" text-anchor="end" class="px" fill="#00aaff">725.65</text>
+<text x="136" y="191.3" class="lbl" fill="#00aaff">Monday's high · Friday's low</text>
+<line x1="112" y1="312.8" x2="648" y2="312.8" stroke="#b388ff" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="58" y="316.8" text-anchor="end" class="px" fill="#b388ff">720.00</text>
+<text x="136" y="307.8" class="lbl" fill="#b388ff">Biggest gamma strike 720</text>
+<line x1="112" y1="335.1" x2="648" y2="335.1" stroke="#ff3355" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="58" y="339.1" text-anchor="end" class="px" fill="#ff3355">718.92</text>
+<text x="136" y="350.1" class="lbl" fill="#ff3355">Monday's low</text>
+<circle cx="120" cy="249.5" r="7" fill="#44ff88"><animate attributeName="r" values="6;9;6" dur="2s" repeatCount="indefinite"/></circle>
+<text x="330" y="263.5" class="lbl" fill="#44ff88" font-weight="700">● SPY premarket ≈723.07</text>
+</svg>
+<p class="ln">SPY is around 723.07 premarket, between Monday's close 721.14 and Monday's high 725.64</p>
+<p class="ln">Monday's high and Friday's low are basically the same spot, 725.65, that's the first level above</p>
+<p class="ln">The 730.97 <abbr title="The price where dealer hedging switches from calming moves to adding to them">flip</abbr> is above that, with today's <abbr title="The price where the most options expiring today would finish worthless">max pain</abbr> at 730 right under it</p>
+<p class="ln">Below, the 720 biggest gamma strike and Monday's low 718.92</p>
+<p class="ln">Options are pricing about ±$8.63 from Monday's close, roughly 713 to 730</p>
+<div class="note"><b class="teal">$QQQ is bouncing too.</b> It's around 647.02 premarket, +0.4%, under the 651 flip, with the 645 biggest gamma strike below</div>
+</section>
+
+<section id="calendar" class="h-blue">
+<div class="sh"><span class="num">05</span><h2>This Week · ET</h2></div>
+<div class="cal">
+<div class="row"><span class="time">TUE 8:30</span><span>Trade deficit (October) came in at $120.27B vs about $119B expected</span></div>
+<div class="row"><span class="time">TUE</span><span>10-year note auction</span></div>
+<div class="row"><span class="time">TUE PRE</span><span>$GME earnings</span></div>
+<div class="row"><span class="time">TUE AFTER</span><span>$LULU (options pricing about ±$9.67), $SNPS (about ±$32.28), $AVAV earnings</span></div>
+<div class="row"><span class="time">WED</span><span>$NVDA expected to file its 10-Q</span></div>
+<div class="row"><span class="time">WED 2:00</span><span>Fed rate decision and projections, Powell after</span></div>
+</div>
+<div class="note">The Fed and the Nvidia filing are both on Wednesday, and a 25 basis point hike is now about 98% priced in prediction markets</div>
+</section>
+
+<section id="focus" class="h-purple">
+<div class="sh"><span class="num">06</span><h2>Focus Stocks</h2></div>
+<table>
+<thead><tr><th>Ticker</th><th>Premarket</th><th>What I'm watching</th></tr></thead>
+<tbody>
+<tr><td class="tk">$SPY</td><td>723.07<br><span class="green">+0.3%</span></td><td>Under 725.65 and the 730.97 flip. 718.92 below</td></tr>
+<tr><td class="tk">$NVDA</td><td>132.43<br><span class="green">+1.2%</span></td><td>Bouncing after a 16.5% drop. I would still wait for the 10-Q before trusting it</td></tr>
+<tr><td class="tk">$TSLA</td><td>362.30<br><span class="red">−1.6%</span></td><td>Merger talks off and a downgrade. I would let it find a level first</td></tr>
+<tr><td class="tk">$LULU</td><td>Earnings</td><td>Reports after the close, options pricing about ±$9.67</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="sectors" class="h-green">
+<div class="sh"><span class="num">07</span><h2>Sectors · Monday's Close</h2></div>
+<div class="strip"><div class="cell" style="background:rgba(68,255,136,0.36)"><b>XLC</b>+1.74%</div><div class="cell" style="background:rgba(255,51,85,0.10)"><b>XLV</b>-0.02%</div><div class="cell" style="background:rgba(255,51,85,0.13)"><b>XLP</b>-0.18%</div><div class="cell" style="background:rgba(255,51,85,0.15)"><b>XLF</b>-0.35%</div><div class="cell" style="background:rgba(255,51,85,0.16)"><b>XLRE</b>-0.38%</div><div class="cell" style="background:rgba(255,51,85,0.18)"><b>XLU</b>-0.56%</div><div class="cell" style="background:rgba(255,51,85,0.20)"><b>XLE</b>-0.67%</div><div class="cell" style="background:rgba(255,51,85,0.35)"><b>XLB</b>-1.65%</div><div class="cell" style="background:rgba(255,51,85,0.43)"><b>XLY</b>-2.18%</div><div class="cell" style="background:rgba(255,51,85,0.43)"><b>XLI</b>-2.19%</div><div class="cell" style="background:rgba(255,51,85,0.43)"><b>XLK</b>-2.23%</div></div>
+<p class="ln">Communication services was the only real green sector Monday, $XLC +1.74%</p>
+<p class="ln">Tech, industrials and discretionary were the worst, all around −2.2%</p>
+<p class="ln">Health care and staples were about flat, money is still sitting in defensives</p>
+</section>
+
+<section id="bishop" class="h-amber">
+<div class="sh"><span class="num">08</span><h2>Bishop's Read</h2></div>
+<span class="read-call">NEUTRAL · WATCH 725.65</span>
+
+<p class="ln">Monday SPY couldn't get back over Friday's low and went down to 718.92</p>
+<p class="ln">This morning it's bouncing a little, around 723, still under 725.65 and under the flip</p>
+<p class="ln">I would watch if SPY can get back over 725.65 after the open. If it gets rejected there, 718.92 is the level I would watch</p>
+<p class="ln">Tomorrow is the Fed and the Nvidia filing on the same day, and a hike is now what's expected</p>
+<p class="ln">I would not be putting on anything big into Wednesday, I would keep it small and quick today</p>
+<div class="cases">
+<div class="case bull"><h3>Bull case needs</h3><ul><li>SPY gets back over 725.65 and holds</li><li>$NVDA keeps bouncing into the filing</li><li>The 10-year auction goes fine</li><li>Oil stays calm after the Hormuz headline</li></ul></div>
+<div class="case bear"><h3>Bear case needs</h3><ul><li>SPY gets rejected at 725.65</li><li>SPY loses 718.92</li><li>Talk of more hikes after December</li><li>Bad news on the Nvidia filing</li></ul></div>
+<div class="case res"><h3>What resolves it</h3>Whether SPY can get back over 725.65 today, and then the Fed and the Nvidia filing on Wednesday</div>
+</div>
+</section>
+
+<section id="learn" class="h-teal learn">
+<div class="sh"><span class="num">09</span><h2>Learn One Thing · Old Support Becomes Resistance</h2></div>
+<p class="ln">You could think of it like this</p>
+<div class="mini">
+<div style="border-color:rgba(0,170,255,.3)"><b class="blue">Friday</b>725.67 was the low, it held as support</div>
+<div style="border-color:rgba(255,51,85,.3)"><b class="red">Monday</b>SPY broke it and topped out at 725.64</div>
+</div>
+<p class="ln">When a level holds as support and then breaks, a lot of people who bought there are now holding a loss</p>
+<p class="ln">When price comes back up to that level, some of them sell to get out even, that's why old support often turns into resistance</p>
+<p class="ln">That's what happened Monday, SPY came right back to Friday's low and stopped 3 cents under it</p>
+<p class="ln">If SPY can get back over it and hold, that usually means those sellers are done</p>
+<p class="ln">If you want the basics behind the levels I use, watch my <a href="https://www.youtube.com/watch?v=dR2lQ1qx_yE" style="color:var(--teal)">Intro to Gamma Exposure session</a>, hopefully that makes sense</p>
+</section>
+
+<footer>
+<div class="sig">Not financial advice, just my opinion · Good luck and take care</div>
+<p>This report is personal market commentary and education from The Market Bishop. It is not a recommendation to buy, sell or hold anything. Options carry real risk and you can lose your whole premium.</p>
+<p>Data: Unusual Whales (prices, premarket candles, gamma levels, max pain, earnings, economic calendar). News via X: Walter Bloomberg, The Kobeissi Letter, unusual_whales, Watcher Guru and Cheddar Flow, citing Semafor, JPMorgan, the Commerce Department, Bloomberg, the WSJ, BNP Paribas, Julius Baer and Invesco.</p>
+</footer>
+</main>
+<script>
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav.top a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{threshold:.12});
+secs.forEach(s=>io.observe(s));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+setTimeout(()=>secs.forEach(s=>s.classList.add('in')),2500);
+</script>
+</body>
+</html>
